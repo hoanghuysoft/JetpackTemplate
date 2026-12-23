@@ -1,0 +1,10 @@
+goal: migrate rn app to jetpack compose.
+use squircle shape instead of RoundedCornerShape
+we will mmvc design
+don't write everything in one file of code, reuse or create resuable components
+keep it clean and organize, avoid boilerplate code
+tech stack: okhttp + Retrofit  + Jetpack datastore
+rule: keep loading/refreshing state resets outside/after the flow collect block (to prevent instant cache emissions from dismissing spinners prematurely)
+.\gradlew bumpPatch — Bumps patch version (e.g. 2.3.10 ➔ 2.3.11) & increments versionCode.
+.\gradlew bumpMinor — Bumps minor version (e.g. 2.3.10 ➔ 2.4.0) & increments versionCode.
+.\gradlew bumpMajor — Bumps major version (e.g. 2.3.10 ➔ 3.0.0) & increments versionCode.

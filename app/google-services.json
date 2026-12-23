@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "674603557783",
+    "firebase_url": "https://word-play-c950c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "word-play-c950c",
+    "storage_bucket": "word-play-c950c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674603557783:android:401b07516f089199045ad2",
+        "android_client_info": {
+          "package_name": "com.techfox.cubu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "674603557783-tn1v0di2jpgp87af41b1t1rok9sqelc1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0RJOw0LZJAmCgo9BVzhbz6-aA8l8zOuQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "674603557783-tn1v0di2jpgp87af41b1t1rok9sqelc1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674603557783:android:54b68eafc5226947045ad2",
+        "android_client_info": {
+          "package_name": "com.twanstudio.wordplay"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "674603557783-tn1v0di2jpgp87af41b1t1rok9sqelc1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0RJOw0LZJAmCgo9BVzhbz6-aA8l8zOuQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "674603557783-tn1v0di2jpgp87af41b1t1rok9sqelc1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

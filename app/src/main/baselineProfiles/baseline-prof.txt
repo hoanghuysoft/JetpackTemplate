@@ -1,0 +1,37 @@
+# Cubu Baseline Profile
+# Pre-compiles critical user journeys: App startup, video feed rendering, video player overlay, and database loading.
+
+# 1. Application & Activity Entry
+Lcom/techfox/cubu/CubuApp;
+Lcom/techfox/cubu/MainActivity;
+Lcom/techfox/cubu/MainActivityKt;
+
+# 2. Main Screen & Navigation
+Lcom/techfox/cubu/ui/main/MainScreenKt;
+Lcom/techfox/cubu/ui/main/BottomNavItem;
+Lcom/techfox/cubu/ui/main/CustomNavHostKt;
+
+# 3. Home Screen, Feed & Virtualized Rows
+Lcom/techfox/cubu/ui/home/HomeScreenKt;
+Lcom/techfox/cubu/ui/home/components/ShowSectionRowKt;
+Lcom/techfox/cubu/ui/home/components/MoviePosterCardKt;
+Lcom/techfox/cubu/ui/home/components/ExternalProvidersRowKt;
+Lcom/techfox/cubu/ui/home/components/DynamicHeroSliderKt;
+Lcom/techfox/cubu/ui/home/components/HeroSliderIndicatorKt;
+
+# 4. Video Player & Media Components
+Lcom/techfox/cubu/ui/main/VideoPlayerOverlayKt;
+Lcom/techfox/cubu/ui/main/GlobalPlayerManager;
+Lcom/techfox/cubu/ui/main/ExpandedPlayerControlsKt;
+Lcom/techfox/cubu/ui/main/FullscreenPlayerControlsKt;
+Lcom/techfox/cubu/ui/components/player/SeekbarKt;
+
+# 5. Core Repositories & Data Layers
+Lcom/techfox/cubu/data/repository/ShowsRepository;
+Lcom/techfox/cubu/data/local/datastore/DataStoreManager;
+Lcom/techfox/cubu/data/local/profile/ProfileVaultDatabase;
+Lcom/techfox/cubu/data/local/profile/ProfilePostDao;
+Lcom/techfox/cubu/data/local/tracker/UserSessionDao;
+Lcom/techfox/cubu/utils/SavedVideoManager;
+Lcom/techfox/cubu/utils/ActualPlayTimeTracker;
+Lcom/techfox/cubu/data/brain/CubuBrainEngine;
